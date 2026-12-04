@@ -1,0 +1,1 @@
+Hello! This is sample.txt served by Express static middleware.

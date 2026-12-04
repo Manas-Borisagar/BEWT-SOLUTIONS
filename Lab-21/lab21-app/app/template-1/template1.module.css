@@ -1,0 +1,20 @@
+.banner {
+  background: linear-gradient(135deg, #1d4ed8, #7c3aed);
+  color: white;
+  padding: 36px;
+  border-radius: 12px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}

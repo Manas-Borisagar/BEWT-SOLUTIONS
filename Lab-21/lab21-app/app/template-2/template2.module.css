@@ -1,0 +1,25 @@
+.pricingRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.plan {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  border: 2px solid #cbd5e1;
+  text-align: center;
+}
+
+.featured {
+  border-color: #16a34a;
+  background: #f0fdf4;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 12px 0;
+}

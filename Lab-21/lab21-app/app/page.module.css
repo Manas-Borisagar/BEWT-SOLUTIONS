@@ -1,0 +1,26 @@
+.hero {
+  background: white;
+  padding: 28px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.hero h1 {
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.grid {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+}

@@ -1,0 +1,13 @@
+{
+  "name": "lab-10",
+  "version": "1.0.0",
+  "description": "Lab 10 - Express Middleware and Static Middleware",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

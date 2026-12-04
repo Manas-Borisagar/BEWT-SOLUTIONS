@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1e293b;
+}
+
+.topbar {
+  background: #0f172a;
+  padding: 14px 24px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.topbar a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.topbar a:hover {
+  color: #38bdf8;
+}
+
+.container {
+  max-width: 960px;
+  margin: 28px auto;
+  padding: 0 20px;
+}

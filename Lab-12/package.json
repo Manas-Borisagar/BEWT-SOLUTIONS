@@ -1,0 +1,15 @@
+{
+  "name": "lab-12",
+  "version": "1.0.0",
+  "description": "Lab 12 - Simple JWT Authentication Demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

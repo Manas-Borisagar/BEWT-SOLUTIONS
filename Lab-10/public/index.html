@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 10 - Static Middleware Demo</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="box">
+    <h1>Lab 10: Static Middleware Works!</h1>
+    <p>This HTML file and its CSS are served from the <code>public/</code> folder using <code>express.static()</code>.</p>
+    <ul>
+      <li><a href="/about.html">Open Static About Page (/about.html)</a></li>
+      <li><a href="/files/about.html">Open via Virtual Prefix (/files/about.html)</a></li>
+      <li><a href="/sample.txt">Open Static Text File (/sample.txt)</a></li>
+      <li><a href="/home">Middleware Demo (/home)</a></li>
+      <li><a href="/admin?role=admin">Auth Middleware Demo (/admin?role=admin)</a></li>
+    </ul>
+  </div>
+</body>
+</html>
